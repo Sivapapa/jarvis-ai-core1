@@ -1,10 +1,12 @@
-# English + Tamil training data
+# English + Tamil text training data
 
-Jarvis starts with **English and Tamil**. Tamil must be represented in Tamil script (தமிழ்) as well as natural written usage, including punctuation and common code-switching between English and Tamil.
+Jarvis's first language milestone is **written English and Tamil**. Tamil must be represented in Tamil script (தமிழ்), including natural sentences, punctuation, everyday expressions, and English-Tamil code-switching where source permissions allow it.
 
-## Important distinction: text vs live speech
+## Scope of this stage: text only
 
-This folder is for text used to train the language model and tokenizer. It does **not** teach Jarvis to hear live Tamil speech. Live speech understanding needs a separate speech-recognition (ASR) component trained or evaluated on properly licensed Tamil audio and transcripts. We will build that as a separate stage.
+For now, prepare text datasets only. Jarvis should display and understand its responses as text. Do not collect, download, or train on audio or voice recordings in this stage.
+
+Voice input, speech recognition, and spoken responses are deliberately deferred to a later phase. Text training alone does not give Jarvis the ability to hear live speech.
 
 ## Before adding any data
 
