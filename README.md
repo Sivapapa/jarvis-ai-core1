@@ -11,9 +11,15 @@ Jarvis is being developed as an independent AI system, with the long-term goal o
 
 The project aims to develop its own tokenizer, model architecture, training pipeline, datasets with documented provenance and licensing, evaluation tools, and inference runtime. It will not rely on ChatGPT, Gemini, or Claude APIs, and the initial models will be trained from random initialization rather than starting from pretrained model weights.
 
+## Language and interaction goal
+
+Jarvis is intended to understand English and Tamil, including natural Tamil script and English-Tamil code-switching. Users should be able to type messages or speak commands. Both input modes will enter one shared conversation pipeline as text. Jarvis will display replies as text; spoken replies are deferred.
+
+The repository now includes a shared message contract and a speech-recognition adapter boundary. Live microphone capture and a trained English/Tamil speech-recognition model are not implemented yet.
+
 ## Current stage
 
-This repository is at the foundation stage. No capable assistant model has been trained yet. Early experiments will use tiny models to validate the training pipeline; these experiments are not expected to provide general-purpose assistant performance.
+This repository is at the foundation stage. No capable assistant model has been trained yet. Early experiments use tiny models to validate the training pipeline; these experiments are not expected to provide general-purpose assistant performance.
 
 ## Development principles
 
@@ -22,13 +28,16 @@ This repository is at the foundation stage. No capable assistant model has been 
 3. Document dataset sources, permissions, and licensing.
 4. Measure model quality instead of claiming capability without evaluation.
 5. Keep secrets, private data, datasets, and model checkpoints out of Git.
+6. Require visible user permission for microphone capture and consequential device actions.
 
 ## Planned components
 
-- Tokenizer and text processing
+- English + Tamil tokenizer and text processing
+- Shared typed-text and voice-transcription message interface
+- Independent speech recognition for English and Tamil
 - Transformer model implementation
-- Training and checkpointing
-- Evaluation and generation
+- Training, checkpointing, evaluation, and generation
+- Windows and Android input interfaces
 - Separate online and Android-oriented offline development paths
 
 ## Compute and cost
