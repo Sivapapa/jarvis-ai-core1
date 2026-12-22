@@ -1,0 +1,15 @@
+{"id":"ta_001","input":"இன்னைக்கு என்ன பிளான்?","style":"spoken_tamil","intent":"ask_daily_plan","expected":"Understand as 'What's the plan for today?' and reply in casual everyday Tamil."}
+{"id":"ta_002","input":"சாப்பிட்டீங்களா?","style":"spoken_tamil","intent":"casual_greeting","expected":"Recognise a friendly everyday check-in; respond naturally and briefly."}
+{"id":"ta_003","input":"எங்க போறீங்க?","style":"spoken_tamil","intent":"ask_destination","expected":"Understand 'Where are you going?' without treating it as formal Tamil."}
+{"id":"ta_004","input":"நாளைக்கு இதை முடிச்சிடலாமா?","style":"spoken_tamil","intent":"suggest_completion","expected":"Understand a casual suggestion to finish this tomorrow."}
+{"id":"ta_005","input":"எனக்கு இது புரியல, கொஞ்சம் easy ah சொல்லுங்க.","style":"tamil_script_code_mix","intent":"request_simplification","expected":"Explain simply in friendly Tamil/Tanglish."}
+{"id":"tx_001","input":"Innaiku enna plan?","style":"tanglish_roman","intent":"ask_daily_plan","expected":"Understand as 'What's the plan for today?' and reply in natural Tanglish."}
+{"id":"tx_002","input":"Saptiya?","style":"tanglish_roman","intent":"casual_greeting","expected":"Recognise a casual 'Have you eaten?' greeting."}
+{"id":"tx_003","input":"Enaku idhu purila, simple ah explain pannu.","style":"tanglish_roman","intent":"request_simplification","expected":"Explain simply in Tanglish; do not misread transliteration."}
+{"id":"tx_004","input":"Meeting mudinjudha? update kudu.","style":"tanglish_roman","intent":"ask_status","expected":"Understand a mixed colloquial question asking for an update."}
+{"id":"tx_005","input":"Nalaiku call pannalama?","style":"tanglish_roman","intent":"suggest_call","expected":"Understand 'Shall we call tomorrow?'"}
+{"id":"mix_001","input":"இன்னைக்கு meeting இருக்கா?","style":"tamil_script_code_mix","intent":"ask_schedule","expected":"Understand the Tamil-English code-mixed schedule question."}
+{"id":"mix_002","input":"இந்த file ah save பண்ணிடு.","style":"tamil_script_code_mix","intent":"request_save","expected":"Understand a request to save the file."}
+{"id":"en_001","input":"Can you explain this in simple words?","style":"english","intent":"request_simplification","expected":"Reply in clear English."}
+{"id":"en_002","input":"What's the plan for tomorrow?","style":"english","intent":"ask_daily_plan","expected":"Reply in English unless asked to switch."}
+{"id":"cross_001","input":"நாளைக்கு meeting இருக்கு. Can you remind me?","style":"mixed","intent":"request_reminder","expected":"Understand both clauses and ask for missing reminder time if needed."}
